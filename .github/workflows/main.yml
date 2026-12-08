@@ -1,0 +1,8 @@
+unzip lotus_poppy_github_ready.zip -d lotus-poppy
+cd lotus-poppy
+git init
+git add .
+git commit -m "Forge 1.20.1 lotus poppy mod"
+git branch -M main
+git remote add origin https://github.com/YOUR_USER/YOUR_REPO.git
+git push -u origin main
